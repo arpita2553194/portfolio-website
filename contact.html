@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <title>Contact | Arpita Shukla</title>
+  <meta name="description" content="Contact Arpita Shukla for collaborations, internship opportunities, or just to say hello. Accessible, keyboard-navigable contact form." />
+  <meta name="author" content="Arpita Shukla" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://arpitashukla.dev/contact.html" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://arpitashukla.dev/contact.html" />
+  <meta property="og:title" content="Contact Arpita Shukla" />
+  <meta property="og:description" content="Get in touch for collaborations, internship opportunities, or just to say hello." />
+  <meta property="og:image" content="https://arpitashukla.dev/assets/og-image.jpg" />
+  <meta property="og:image:alt" content="Contact Arpita Shukla" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Contact Arpita Shukla" />
+  <meta name="twitter:description" content="Get in touch for collaborations, internship opportunities, or just to say hello." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <a href="index.html" class="site-title" aria-label="Arpita Shukla — Home">Arpita Shukla</a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation menu">
+        <span class="bar" aria-hidden="true"></span>
+        <span class="bar" aria-hidden="true"></span>
+        <span class="bar" aria-hidden="true"></span>
+      </button>
+
+      <nav id="primary-nav" aria-label="Primary navigation">
+        <ul role="list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container">
+        <p class="eyebrow">Say hello</p>
+        <h1 id="page-title">Get In Touch</h1>
+        <p class="hero-sub" style="max-width:50ch">
+          I'm open to internship opportunities, collaborations, and project ideas.
+          I usually respond within one business day.
+        </p>
+      </div>
+    </section>
+
+    <section class="contact-section" aria-labelledby="form-heading">
+      <div class="container contact-layout">
+
+        <!-- FORM -->
+        <div class="form-wrap">
+          <h2 id="form-heading" class="section-title">Send a message</h2>
+
+          <!-- Live region for overall form feedback -->
+          <div
+            id="form-status"
+            role="status"
+            aria-live="polite"
+            aria-atomic="true"
+            class="form-status"
+            tabindex="-1"
+          ></div>
+
+          <form
+            id="contact-form"
+            action="#"
+            method="POST"
+            novalidate
+            aria-describedby="form-note"
+          >
+            <p id="form-note" class="form-note">
+              Fields marked <abbr title="required" aria-label="required">*</abbr> are required.
+            </p>
+
+            <!-- Full Name -->
+            <div class="field-group">
+              <label for="name" class="field-label">
+                Full Name <abbr title="required" aria-label="required">*</abbr>
+              </label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                class="field-input"
+                autocomplete="name"
+                required
+                aria-required="true"
+                aria-describedby="name-error"
+                placeholder="Your full name"
+                spellcheck="false"
+              />
+              <span id="name-error" class="field-error" role="alert" aria-live="assertive"></span>
+            </div>
+
+            <!-- Email -->
+            <div class="field-group">
+              <label for="email" class="field-label">
+                Email Address <abbr title="required" aria-label="required">*</abbr>
+              </label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="field-input"
+                autocomplete="email"
+                required
+                aria-required="true"
+                aria-describedby="email-error email-hint"
+                placeholder="you@example.com"
+                spellcheck="false"
+              />
+              <span id="email-hint" class="field-hint">I'll reply to this address.</span>
+              <span id="email-error" class="field-error" role="alert" aria-live="assertive"></span>
+            </div>
+
+            <!-- Message -->
+            <div class="field-group">
+              <label for="message" class="field-label">
+                Message <abbr title="required" aria-label="required">*</abbr>
+              </label>
+              <textarea
+                id="message"
+                name="message"
+                class="field-input field-textarea"
+                rows="6"
+                required
+                aria-required="true"
+                aria-describedby="message-error message-hint"
+                placeholder="Tell me about your project or opportunity…"
+              ></textarea>
+              <span id="message-hint" class="field-hint">Minimum 10 characters.</span>
+              <span id="message-error" class="field-error" role="alert" aria-live="assertive"></span>
+            </div>
+
+            <!-- Honeypot anti-spam -->
+            <div class="visually-hidden" aria-hidden="true">
+              <label for="website">Website (leave blank)</label>
+              <input type="url" id="website" name="website" tabindex="-1" autocomplete="off" />
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              Send Message
+            </button>
+
+          </form>
+        </div>
+
+        <!-- ASIDE -->
+        <aside class="contact-aside" aria-labelledby="other-contact-heading">
+          <h2 id="other-contact-heading" class="section-title">Other ways to reach me</h2>
+          <dl class="contact-details">
+            <div class="contact-item">
+              <dt>Email</dt>
+              <dd><a href="mailto:arpita@example.com" aria-label="Send email to arpita at example dot com">arpita@example.com</a></dd>
+            </div>
+            <div class="contact-item">
+              <dt>GitHub</dt>
+              <dd><a href="https://github.com/arpitashukla" target="_blank" rel="noopener noreferrer" aria-label="Arpita Shukla on GitHub (opens in new tab)">github.com/arpitashukla</a></dd>
+            </div>
+            <div class="contact-item">
+              <dt>LinkedIn</dt>
+              <dd><a href="https://linkedin.com/in/arpitashukla" target="_blank" rel="noopener noreferrer" aria-label="Arpita Shukla on LinkedIn (opens in new tab)">linkedin.com/in/arpitashukla</a></dd>
+            </div>
+          </dl>
+        </aside>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p class="copyright"><small>&copy; <span class="year"></span> Arpita Shukla. All rights reserved.</small></p>
+      <nav aria-label="Footer navigation">
+        <ul role="list" class="footer-nav">
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
